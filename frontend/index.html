@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RetroVT | Oyun ve Emülasyon Yönetimi</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#ana-sayfa">Retro<span>VT</span></a>
+    <nav id="menu" aria-label="Ana menü"></nav>
+    <a class="api-link" href="/docs" aria-label="API belgeleri (Swagger)">Swagger / API</a>
+  </aside>
+  <main>
+    <header class="page-header">
+      <div><p class="eyebrow">Oyun ve emülasyon yönetimi</p><h1 id="heading" tabindex="-1">Ana Sayfa</h1></div>
+      <div id="actions" class="toolbar"></div>
+    </header>
+    <p id="status" class="notice" role="status" aria-live="polite" hidden></p>
+    <div id="content" aria-busy="true"><p>Yükleniyor…</p></div>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <header class="dialog-header">
+      <h2 id="dialog-title"></h2>
+      <form method="dialog"><button type="submit" class="quiet">Kapat</button></form>
+    </header>
+    <p id="dialog-status" class="notice" role="status" aria-live="polite" hidden></p>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
